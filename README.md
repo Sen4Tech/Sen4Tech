@@ -12,7 +12,7 @@
   <a href="https://linkedin.com/in/oktavianuschen">
     <img height="32" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>&nbsp;
-  <a href="https://instagram.com/oktasn._">
+  <a href="https://instagram.com/oktaa.sn">
     <img height="32" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>&nbsp;
   <a href="mailto:Oktavianuschn@gmail.com">
